@@ -1,0 +1,6 @@
+{
+  "name": "Panificadora e Confeitaria Cia do Trigo",
+  "description": "Panificadora e Confeitaria Cia do Trigo em Palotina-PR. Pães, doces, salgados, cafés, lanches, confeitaria e delivery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
